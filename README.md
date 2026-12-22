@@ -28,7 +28,13 @@ https://nithiyajarvis.github.io/responsive-internship-board/
 - `internships.json` – Internship data
 
 ## Screenshots
-Add your website screenshots to the `screenshots` folder and link them here.
+## Screenshots
+
+### Website Home Page
+![Website Home](screenshots/website-home.png)
+
+### Search and Filters
+![Search and Filters](screenshots/search-filter.png)
 
 ## Deployment
 Hosted using GitHub Pages.
