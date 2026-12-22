@@ -1,0 +1,412 @@
+{
+  "internships": [
+    {
+      "id": "INT-101",
+      "title": "Frontend Intern",
+      "domain": "Full Stack Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "openings": 3,
+      "duration": "8 weeks",
+      "stipend": "Unpaid",
+      "description": "Help build accessible learning programme pages and improve the student experience.",
+      "eligibility": "Students comfortable with basic HTML and CSS."
+    },
+    {
+      "id": "INT-102",
+      "title": "API Engineering Intern",
+      "domain": "Full Stack Development",
+      "mode": "Hybrid",
+      "location": "Pune",
+      "skills": [
+        "Node.js",
+        "SQL",
+        "Testing"
+      ],
+      "openings": 2,
+      "duration": "10 weeks",
+      "stipend": "₹8,000/month",
+      "description": "Support API development, validation and integration for learning tools.",
+      "eligibility": "Students interested in JavaScript, APIs and databases."
+    },
+    {
+      "id": "INT-103",
+      "title": "UI/UX Intern",
+      "domain": "UI/UX",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Figma",
+        "Research",
+        "Accessibility"
+      ],
+      "openings": 1,
+      "duration": "6 weeks",
+      "stipend": "Unpaid",
+      "description": "Assist with user research, wireframes and accessible interface improvements.",
+      "eligibility": "Students with an interest in design and usability."
+    },
+    {
+      "id": "INT-104",
+      "title": "Data Analyst Intern",
+      "domain": "Data Analytics",
+      "mode": "On-site",
+      "location": "Bengaluru",
+      "skills": [
+        "Excel",
+        "SQL",
+        "Data visualisation"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "₹7,000/month",
+      "description": "Clean programme data and create simple reports for the team.",
+      "eligibility": "Students who enjoy working with spreadsheets and data."
+    },
+    {
+      "id": "INT-105",
+      "title": "Security Operations Intern",
+      "domain": "Cyber Security",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Linux",
+        "Logs",
+        "Networking"
+      ],
+      "openings": 1,
+      "duration": "8 weeks",
+      "stipend": "Unpaid",
+      "description": "Learn security monitoring basics and help document safe operating practices.",
+      "eligibility": "Students interested in networks and information security."
+    },
+    {
+      "id": "INT-106",
+      "title": "Machine Learning Intern",
+      "domain": "AI & Machine Learning",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Python",
+        "Pandas",
+        "Scikit-learn"
+      ],
+      "openings": 2,
+      "duration": "10 weeks",
+      "stipend": "₹9,000/month",
+      "description": "Prepare datasets and prototype beginner-friendly machine learning experiments.",
+      "eligibility": "Students with basic Python knowledge."
+    },
+    {
+      "id": "INT-107",
+      "title": "Cloud Support Intern",
+      "domain": "Cloud Computing",
+      "mode": "Hybrid",
+      "location": "Chennai",
+      "skills": [
+        "Linux",
+        "Cloud basics",
+        "Networking"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "₹6,000/month",
+      "description": "Help document cloud environments and investigate basic support requests.",
+      "eligibility": "Students curious about cloud infrastructure."
+    },
+    {
+      "id": "INT-108",
+      "title": "Digital Content Intern",
+      "domain": "Digital Marketing",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Writing",
+        "SEO",
+        "Social media"
+      ],
+      "openings": 3,
+      "duration": "6 weeks",
+      "stipend": "Unpaid",
+      "description": "Create clear learning updates and assist with content planning.",
+      "eligibility": "Students with strong writing and communication skills."
+    },
+    {
+      "id": "INT-109",
+      "title": "Product Research Intern",
+      "domain": "Product Management",
+      "mode": "Hybrid",
+      "location": "Mumbai",
+      "skills": [
+        "Research",
+        "Documentation",
+        "Spreadsheets"
+      ],
+      "openings": 1,
+      "duration": "8 weeks",
+      "stipend": "₹7,500/month",
+      "description": "Collect student feedback and summarise product improvement opportunities.",
+      "eligibility": "Students interested in product thinking and research."
+    },
+    {
+      "id": "INT-110",
+      "title": "Python Developer Intern",
+      "domain": "Full Stack Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Git"
+      ],
+      "openings": 2,
+      "duration": "10 weeks",
+      "stipend": "₹8,000/month",
+      "description": "Contribute small backend features to internal learning applications.",
+      "eligibility": "Students with beginner Python skills."
+    },
+    {
+      "id": "INT-111",
+      "title": "Frontend Accessibility Intern",
+      "domain": "Full Stack Development",
+      "mode": "Hybrid",
+      "location": "Chennai",
+      "skills": [
+        "HTML",
+        "ARIA",
+        "CSS"
+      ],
+      "openings": 1,
+      "duration": "6 weeks",
+      "stipend": "Unpaid",
+      "description": "Review pages for keyboard access, labels and readable layouts.",
+      "eligibility": "Students interested in inclusive web experiences."
+    },
+    {
+      "id": "INT-112",
+      "title": "Visual Design Intern",
+      "domain": "UI/UX",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Figma",
+        "Typography",
+        "Prototyping"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "₹5,000/month",
+      "description": "Create interface concepts and reusable visual components.",
+      "eligibility": "Students with a design portfolio or practice projects."
+    },
+    {
+      "id": "INT-113",
+      "title": "Data Visualisation Intern",
+      "domain": "Data Analytics",
+      "mode": "Hybrid",
+      "location": "Hyderabad",
+      "skills": [
+        "Power BI",
+        "Excel",
+        "Charts"
+      ],
+      "openings": 1,
+      "duration": "8 weeks",
+      "stipend": "₹7,000/month",
+      "description": "Turn programme metrics into clear charts and dashboards.",
+      "eligibility": "Students interested in communicating insights with data."
+    },
+    {
+      "id": "INT-114",
+      "title": "Threat Research Intern",
+      "domain": "Cyber Security",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Networking",
+        "Research",
+        "Linux"
+      ],
+      "openings": 1,
+      "duration": "10 weeks",
+      "stipend": "Unpaid",
+      "description": "Research common online threats and prepare awareness notes.",
+      "eligibility": "Students with foundational networking knowledge."
+    },
+    {
+      "id": "INT-115",
+      "title": "AI Research Assistant",
+      "domain": "AI & Machine Learning",
+      "mode": "Hybrid",
+      "location": "Pune",
+      "skills": [
+        "Python",
+        "Jupyter",
+        "Machine learning"
+      ],
+      "openings": 1,
+      "duration": "10 weeks",
+      "stipend": "₹9,000/month",
+      "description": "Support small experiments and organise research observations.",
+      "eligibility": "Students interested in applied AI and experimentation."
+    },
+    {
+      "id": "INT-116",
+      "title": "DevOps Intern",
+      "domain": "Cloud Computing",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Git",
+        "Linux",
+        "CI/CD"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "₹8,000/month",
+      "description": "Learn deployment workflows and improve project documentation.",
+      "eligibility": "Students familiar with basic command-line tools."
+    },
+    {
+      "id": "INT-117",
+      "title": "SEO Intern",
+      "domain": "Digital Marketing",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "SEO",
+        "Keyword research",
+        "Analytics"
+      ],
+      "openings": 2,
+      "duration": "6 weeks",
+      "stipend": "Unpaid",
+      "description": "Research search topics and help improve educational content discovery.",
+      "eligibility": "Students interested in content and search marketing."
+    },
+    {
+      "id": "INT-118",
+      "title": "Community Marketing Intern",
+      "domain": "Digital Marketing",
+      "mode": "Hybrid",
+      "location": "Chennai",
+      "skills": [
+        "Communication",
+        "Social media",
+        "Canva"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "₹5,000/month",
+      "description": "Help share programme updates and engage with learner communities.",
+      "eligibility": "Students with clear communication skills."
+    },
+    {
+      "id": "INT-119",
+      "title": "Product Operations Intern",
+      "domain": "Product Management",
+      "mode": "On-site",
+      "location": "Bengaluru",
+      "skills": [
+        "Planning",
+        "Excel",
+        "Documentation"
+      ],
+      "openings": 1,
+      "duration": "8 weeks",
+      "stipend": "₹7,500/month",
+      "description": "Maintain task notes and help coordinate programme feedback.",
+      "eligibility": "Students who are organised and detail-oriented."
+    },
+    {
+      "id": "INT-120",
+      "title": "JavaScript Developer Intern",
+      "domain": "Full Stack Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "JavaScript",
+        "DOM",
+        "GitHub"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "Unpaid",
+      "description": "Build and refine small browser-based features for learning resources.",
+      "eligibility": "Students learning JavaScript fundamentals."
+    },
+    {
+      "id": "INT-121",
+      "title": "Interaction Design Intern",
+      "domain": "UI/UX",
+      "mode": "Hybrid",
+      "location": "Hyderabad",
+      "skills": [
+        "Figma",
+        "User flows",
+        "Accessibility"
+      ],
+      "openings": 1,
+      "duration": "6 weeks",
+      "stipend": "₹5,500/month",
+      "description": "Map user journeys and prototype simple interactions.",
+      "eligibility": "Students interested in interaction design."
+    },
+    {
+      "id": "INT-122",
+      "title": "Business Data Intern",
+      "domain": "Data Analytics",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Reporting"
+      ],
+      "openings": 2,
+      "duration": "8 weeks",
+      "stipend": "₹6,500/month",
+      "description": "Assist with data checks and weekly programme reporting.",
+      "eligibility": "Students with basic spreadsheet skills."
+    },
+    {
+      "id": "INT-123",
+      "title": "Cloud Security Intern",
+      "domain": "Cloud Computing",
+      "mode": "Hybrid",
+      "location": "Chennai",
+      "skills": [
+        "Cloud security",
+        "IAM",
+        "Networking"
+      ],
+      "openings": 1,
+      "duration": "10 weeks",
+      "stipend": "₹8,500/month",
+      "description": "Document identity and access management practices in sample environments.",
+      "eligibility": "Students interested in cloud and security fundamentals."
+    },
+    {
+      "id": "INT-124",
+      "title": "AI Content Evaluation Intern",
+      "domain": "AI & Machine Learning",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Research",
+        "Python basics",
+        "Critical thinking"
+      ],
+      "openings": 2,
+      "duration": "6 weeks",
+      "stipend": "Unpaid",
+      "description": "Review sample AI-generated learning explanations for clarity and usefulness.",
+      "eligibility": "Students who enjoy research and careful evaluation."
+    }
+  ]
+}
