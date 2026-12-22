@@ -122,7 +122,7 @@
     message.textContent = "Loading internship opportunities…";
     statusPanel.append(spinner, message);
     try {
-      const response = await fetch("./data/internships.json");
+      const response = await fetch("./internships.json");;
       if (!response.ok) throw new Error(`Request failed (${response.status})`);
       const payload = await response.json();
       if (!payload || !Array.isArray(payload.internships)) throw new Error("The internship data format is invalid.");
